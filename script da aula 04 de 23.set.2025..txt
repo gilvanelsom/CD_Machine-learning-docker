@@ -1,0 +1,12 @@
+AULA 23 set de 2025
+
+Baixar os 3 arqivos no ZAP: modelo_google.ipynb \ estatistica_google.ipynb \ previsão_google.ipynb
+transferir esses 3 arquivos para -> jupyter -> notebooks -> codigos.
+criar uma pasta: 'MODELOS' dentro de: -> notebooks
+colocar no requirements.txt
+
+Visto na aula:
+1- estatisticas_googe - jupyter notebook
+2- modelo_google - jupyter notebook
+3- previsão_google - jupyter notebook
+

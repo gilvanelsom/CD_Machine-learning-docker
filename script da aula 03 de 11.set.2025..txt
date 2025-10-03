@@ -1,0 +1,18 @@
+SCRIPT DA AULA 03 DO DIA 11 DE SET 2025.
+
+(localhost:8889)
+- Abrir a pasta jupyter --> notebooks
+
+- Criar duas pastas: 
+                    Codigos e Dataset
+
+- Dentro de Codigos: Vai os arquivos: acidentes.ipynb
+                                      acidentes-predição.ipynb
+
+- Dentro de Database: Vai os arquivos: acidesntes_mes.cvs
+
+______________________________________________________________________
+
+localhost:8889 --> codigos --> acidentes.ipynb
+
+- Na pasta "acidentes" tem o conteudo da aula de hoje. (Série temporal)
